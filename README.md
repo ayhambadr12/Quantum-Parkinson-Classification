@@ -13,8 +13,7 @@ This repository provides the implementation of a Quantum Support Vector Classifi
 ## Requirements
 To run this code, you will need Python 3.8+ and the following dependencies:
 
+<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/bd6ebad3-c9f2-4b50-a3e7-eb65ae84e393" />
 ```bash
 pip install qiskit qiskit-machine-learning qiskit-aer scikit-learn pandas numpy
 
-
-<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/bd6ebad3-c9f2-4b50-a3e7-eb65ae84e393" />
