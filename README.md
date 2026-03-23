@@ -15,4 +15,6 @@ To run this code, you will need Python 3.8+ and the following dependencies:
 
 ```bash
 pip install qiskit qiskit-machine-learning qiskit-aer scikit-learn pandas numpy
-<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/b5ffd244-7a7b-4e4e-ae64-2b9aa9890a6f" />
+
+
+<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/bd6ebad3-c9f2-4b50-a3e7-eb65ae84e393" />
