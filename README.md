@@ -13,7 +13,10 @@ This repository provides the implementation of a Quantum Support Vector Classifi
 ## Requirements
 To run this code, you will need Python 3.8+ and the following dependencies:
 
-<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/bd6ebad3-c9f2-4b50-a3e7-eb65ae84e393" />
 ```bash
 pip install qiskit qiskit-machine-learning qiskit-aer scikit-learn pandas numpy
+```
+## Results
+Below is the output of the 5-fold cross-validation pipeline, demonstrating the 100% recall achieved by the proposed PauliFeatureMap under depolarising noise:
 
+<img width="1920" height="1020" alt="Screenshot 2026-02-21 204412" src="https://github.com/user-attachments/assets/99eb43b2-dc8e-47e1-a864-7b06b1a05f69" />
